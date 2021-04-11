@@ -1,2 +1,3 @@
 Here's a list of supported devices, for each runner configuration (`os`):
 
+- [`macos-10.15`](Devices-macos-10.15)
