@@ -1,92 +1,92 @@
 "model" | "os" | "os_version" | "udid"
 --- | --- | --- | ---
-`Apple TV` | `tvOS` | `17.0` | `3BD81D1B-012A-4F5E-A78A-26D0786114BB`
-`Apple TV 4K (3rd generation)` | `tvOS` | `17.0` | `24D8CF45-8E19-4F1C-82EE-478C933086E4`
-`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `17.0` | `E532DA27-9035-4894-BC50-CBAB9B05FE37`
-`Apple TV` | `tvOS` | `16.1` | `8F66C230-EE2F-4A49-898F-E0EBC37919E8`
-`Apple TV 4K (3rd generation)` | `tvOS` | `16.1` | `8C2D07EC-B4F0-47C1-8812-5B33F9FF2E07`
-`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `16.1` | `DACE83D9-C132-408D-839A-660A0125C7A0`
-`Apple Watch Series 5 (40mm)` | `watchOS` | `9.1` | `C623691B-1EC6-40F6-AC81-D0A2C7C71F3E`
-`Apple Watch Series 5 (44mm)` | `watchOS` | `9.1` | `15EE8AB0-64A1-4D7A-AF26-F06C9F10AF04`
-`Apple Watch Series 6 (40mm)` | `watchOS` | `9.1` | `F5572341-4401-430A-8D1F-31456781B5B3`
-`Apple Watch Series 6 (44mm)` | `watchOS` | `9.1` | `64994B39-6938-44B2-A6B4-A44C82157223`
-`Apple Watch Series 7 (41mm)` | `watchOS` | `9.1` | `F8F6B7FE-0BE2-4EDB-9904-15E2F21EC08D`
-`Apple Watch Series 7 (45mm)` | `watchOS` | `9.1` | `038EA212-45FA-4BC1-A057-E709AFBD8DE1`
-`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `9.1` | `352AB0F3-663B-4016-805E-C25A6851C601`
-`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `9.1` | `EFAD7370-7A77-4FCC-8D04-D8522EACDDD6`
-`Apple Watch Series 8 (41mm)` | `watchOS` | `9.1` | `B142B461-F862-4EB4-9BAE-26C6D8545C6B`
-`Apple Watch Series 8 (45mm)` | `watchOS` | `9.1` | `C7858656-1A22-424C-966B-1438708E5022`
-`Apple Watch Ultra (49mm)` | `watchOS` | `9.1` | `418B967C-9A85-493D-BAC8-582B530C8EDF`
-`Apple Watch Series 5 (40mm)` | `watchOS` | `9.4` | `AA3DCF3B-81BA-442B-9D23-4B0F5553F912`
-`Apple Watch Series 5 (44mm)` | `watchOS` | `9.4` | `0A29B2E7-B0B4-4395-A293-957C7AEAE4F7`
-`Apple Watch Series 6 (40mm)` | `watchOS` | `9.4` | `A4FE67F8-F674-4DFD-AD69-0268A236F6F1`
-`Apple Watch Series 6 (44mm)` | `watchOS` | `9.4` | `C78C2841-21EC-45D4-96F7-EF90E8242592`
-`Apple Watch Series 7 (41mm)` | `watchOS` | `9.4` | `348D2789-6D14-466C-9362-5A381C3E2473`
-`Apple Watch Series 7 (45mm)` | `watchOS` | `9.4` | `E7F1D035-0816-4E1E-B617-CA67469A0A3B`
-`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `9.4` | `28D2907C-D7ED-4D6C-9D43-C4CF313ED3BC`
-`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `9.4` | `02B106CD-259D-4156-A9A0-2D593C1E2E0E`
-`Apple Watch Series 8 (41mm)` | `watchOS` | `9.4` | `4950A69D-22A5-4A2D-875E-7C05379DCB4A`
-`Apple Watch Series 8 (45mm)` | `watchOS` | `9.4` | `8F4D0B8B-1380-4920-B4A9-A12656C84173`
-`Apple Watch Ultra (49mm)` | `watchOS` | `9.4` | `AE2C11ED-2E06-4333-8A96-DB3DF38AA206`
-`Apple Watch Series 5 (40mm)` | `watchOS` | `10.2` | `81F45D5A-793B-47CB-AD1C-61CF2E8167D9`
-`Apple Watch Series 5 (44mm)` | `watchOS` | `10.2` | `720D8A13-6C8F-4FA1-BA2A-7419604273BD`
-`Apple Watch Series 6 (40mm)` | `watchOS` | `10.2` | `E1AF897D-B3C2-4FFE-B8B0-F283193A878A`
-`Apple Watch Series 6 (44mm)` | `watchOS` | `10.2` | `DA9D9725-9BB4-47E1-96FA-28849DA596BF`
-`Apple Watch Series 7 (41mm)` | `watchOS` | `10.2` | `838A4438-5047-4722-8337-7D205E38DD79`
-`Apple Watch Series 7 (45mm)` | `watchOS` | `10.2` | `E912D645-306D-4D50-B6C8-3A60C44C7BF3`
-`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `10.2` | `F3FC4F02-B72E-4745-94F1-734746E53412`
-`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `10.2` | `5D373368-7E5A-4D5B-AFF6-846D296C4268`
-`Apple Watch Series 8 (41mm)` | `watchOS` | `10.2` | `8DF16F13-0771-4C07-B9B5-8568222E2736`
-`Apple Watch Series 8 (45mm)` | `watchOS` | `10.2` | `D1AE936E-BAB8-48C8-98DC-AF0879A4792C`
-`Apple Watch Ultra (49mm)` | `watchOS` | `10.2` | `1D712340-2AEF-433A-8C53-6A2A3F1F3D6F`
-`Apple Watch Series 9 (41mm)` | `watchOS` | `10.2` | `B04F14E4-9493-4246-B25F-A4BD098C3FBA`
-`Apple Watch Series 9 (45mm)` | `watchOS` | `10.2` | `06A462C6-8283-4DBD-87EA-CA61D7758A10`
-`Apple Watch Ultra 2 (49mm)` | `watchOS` | `10.2` | `313F897B-6FD8-4C16-B426-9B433BACFFF4`
-`Apple TV` | `tvOS` | `17.2` | `FC4BAA23-4A7A-4FD2-BA63-4D86EE941635`
-`Apple TV 4K (3rd generation)` | `tvOS` | `17.2` | `60CDA3DF-599C-41E0-9627-1A93FA1F3417`
-`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `17.2` | `91C9477C-B35A-416A-B86E-2F4FED984EA4`
-`iPhone SE (3rd generation)` | `iOS` | `17.0` | `B218EDE0-92B1-4775-A919-D647FDBDD6FE`
-`iPhone 14` | `iOS` | `17.0` | `77692554-BC12-49A5-9AF9-E94A08E0F3D5`
-`iPhone 14 Plus` | `iOS` | `17.0` | `E93651AA-6E7B-4062-A1B7-C28332D58D9D`
-`iPhone 14 Pro` | `iOS` | `17.0` | `BBE9CCA6-DEE6-43E0-9BC0-7CC5758F5DE0`
-`iPhone 14 Pro Max` | `iOS` | `17.0` | `FAF7E072-A51A-4F47-A052-8E88F5C7D0C5`
-`iPhone 15` | `iOS` | `17.0` | `F56B363B-7159-49E4-A996-5813517B2CAA`
-`iPhone 15 Plus` | `iOS` | `17.0` | `9B653F21-2686-4225-A684-8801CDB30E60`
-`iPhone 15 Pro` | `iOS` | `17.0` | `1D46490A-9A8A-48C0-ACAB-1000182BD19D`
-`iPhone 15 Pro Max` | `iOS` | `17.0` | `0AF5D289-7C79-443E-ACED-525E1C142C1F`
-`iPad Air (5th generation)` | `iOS` | `17.0` | `DC124721-62AD-49DA-BAB4-3212FBE1D63D`
-`iPad (10th generation)` | `iOS` | `17.0` | `21FF6529-81F3-4E40-AAB2-0367A9F26232`
-`iPad mini (6th generation)` | `iOS` | `17.0` | `F1D92FDD-E165-46ED-A7A9-1B7756C5418E`
-`iPad Pro (11-inch) (4th generation)` | `iOS` | `17.0` | `EE5974A4-0B99-4CAD-B448-966CA94A3670`
-`iPad Pro (12.9-inch) (6th generation)` | `iOS` | `17.0` | `E239AA0F-4463-4FCE-9B83-705612C67068`
-`Apple TV` | `tvOS` | `16.4` | `354779EA-33A8-4E69-A762-4E1B92E91CB4`
-`Apple TV 4K (3rd generation)` | `tvOS` | `16.4` | `42D6264F-4159-49D6-9016-7D056CAA5FB6`
-`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `16.4` | `6447D4F8-88EB-49BD-96B5-041E791F0CC9`
-`iPhone SE (3rd generation)` | `iOS` | `17.2` | `E637AE23-58EE-4531-9425-0793FEB2800C`
-`iPhone 14` | `iOS` | `17.2` | `B098CD56-CC1E-4E66-8D30-64A8A5F66453`
-`iPhone 14 Plus` | `iOS` | `17.2` | `545DCFDB-2E52-47BE-ACF1-288A35DB0C51`
-`iPhone 14 Pro` | `iOS` | `17.2` | `C0EAB91D-B2D5-4059-BEA6-7F10BC194519`
-`iPhone 14 Pro Max` | `iOS` | `17.2` | `B317FB08-29C8-4DA4-9E10-FD29FC4091F8`
-`iPhone 15` | `iOS` | `17.2` | `1DC3582B-C7D5-4401-B97D-50CD10ADF92C`
-`iPhone 15 Plus` | `iOS` | `17.2` | `D1A79857-5C49-45A2-9249-AF789D5F86F4`
-`iPhone 15 Pro` | `iOS` | `17.2` | `DE4F46E5-425E-4658-956C-6A40D85B7058`
-`iPhone 15 Pro Max` | `iOS` | `17.2` | `7E8AA23E-DC8D-4549-904A-7AEEC1DA5578`
-`iPad Air (5th generation)` | `iOS` | `17.2` | `25446FD0-DD90-487F-934B-5C817060A2D3`
-`iPad (10th generation)` | `iOS` | `17.2` | `0B994691-D960-4310-AE9E-774FEF95E400`
-`iPad mini (6th generation)` | `iOS` | `17.2` | `F7AE8612-E4C4-43CA-93E0-5B0F05D04A5F`
-`iPad Pro (11-inch) (4th generation)` | `iOS` | `17.2` | `DF126357-9072-4E20-868A-093E06F6AFB1`
-`iPad Pro (12.9-inch) (6th generation)` | `iOS` | `17.2` | `56F6FB74-C17B-41E0-AAE0-811D67950F83`
-`Apple Watch Series 5 (40mm)` | `watchOS` | `10.0` | `242C0B63-EEC2-4AD3-9B6A-5516E8E9FF19`
-`Apple Watch Series 5 (44mm)` | `watchOS` | `10.0` | `5139BEF5-6945-4708-8154-B6EC1D77E863`
-`Apple Watch Series 6 (40mm)` | `watchOS` | `10.0` | `643858D4-A611-433E-ACAE-0BCEFBE7905F`
-`Apple Watch Series 6 (44mm)` | `watchOS` | `10.0` | `625F5FCF-7169-44B5-BF5B-5A467DE612C9`
-`Apple Watch Series 7 (41mm)` | `watchOS` | `10.0` | `54CB6314-9E43-409E-ABAF-9CC9682ED899`
-`Apple Watch Series 7 (45mm)` | `watchOS` | `10.0` | `E441C019-9368-474E-A499-DA7B540031E2`
-`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `10.0` | `4AEF7939-D7C2-4D69-AABE-4F3112D84F0B`
-`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `10.0` | `616E6A2D-D0AF-4632-8A86-7E1490664586`
-`Apple Watch Series 8 (41mm)` | `watchOS` | `10.0` | `0D0B55CB-B23D-4C04-A490-4C03FF496C1F`
-`Apple Watch Series 8 (45mm)` | `watchOS` | `10.0` | `16FEE62C-6EE2-44BB-8745-D642A81421B5`
-`Apple Watch Ultra (49mm)` | `watchOS` | `10.0` | `952BDC87-65EF-4ABD-BC35-2473A987A449`
-`Apple Watch Series 9 (41mm)` | `watchOS` | `10.0` | `6E6F8AA0-F422-4D70-A45A-81318845C0FF`
-`Apple Watch Series 9 (45mm)` | `watchOS` | `10.0` | `EE4F6155-FFBC-4B43-80E2-D82D7E945B34`
-`Apple Watch Ultra 2 (49mm)` | `watchOS` | `10.0` | `92497434-C199-4DD8-81D2-A3A1B265BF78`
+`Apple TV` | `tvOS` | `17.0` | `AF23BD0C-ABAD-484C-9C23-B53E72FAE8D3`
+`Apple TV 4K (3rd generation)` | `tvOS` | `17.0` | `0E57B463-CADF-4F07-9AB2-949657BD57F1`
+`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `17.0` | `57A5B3CF-42A0-4236-B32E-970719CBCDBD`
+`Apple TV` | `tvOS` | `16.1` | `7F8AD1F0-CE24-4820-84ED-BE4D0CC6C994`
+`Apple TV 4K (3rd generation)` | `tvOS` | `16.1` | `530103B7-C47E-4E83-B21A-E08DB11F89DE`
+`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `16.1` | `3E892EAC-D5BB-4F05-8E9C-6B7619CB69F4`
+`Apple Watch Series 5 (40mm)` | `watchOS` | `9.1` | `EC2FEC49-CA11-4095-ABDE-93B0D5F60547`
+`Apple Watch Series 5 (44mm)` | `watchOS` | `9.1` | `220168EC-C052-49CE-9CE7-2B929EA6D06C`
+`Apple Watch Series 6 (40mm)` | `watchOS` | `9.1` | `ADF0D2F7-1B77-4772-830A-078AF2A31895`
+`Apple Watch Series 6 (44mm)` | `watchOS` | `9.1` | `50CD5912-0E80-4976-B0D1-483C4469AF11`
+`Apple Watch Series 7 (41mm)` | `watchOS` | `9.1` | `8EC30F60-F659-4414-9E0D-9A32C19B27F8`
+`Apple Watch Series 7 (45mm)` | `watchOS` | `9.1` | `035667BC-1BFE-4D0E-BA64-EBBC255947B9`
+`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `9.1` | `5EAC9B2D-7252-42AD-AF07-57B7D1DFBF6D`
+`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `9.1` | `9D827178-5C47-4F73-92D6-ED70D2692289`
+`Apple Watch Series 8 (41mm)` | `watchOS` | `9.1` | `A43CC1AA-D9B0-45F6-B9D9-1F2AFEE574C5`
+`Apple Watch Series 8 (45mm)` | `watchOS` | `9.1` | `4F59CED5-4090-4403-AAE7-AC49F48A581F`
+`Apple Watch Ultra (49mm)` | `watchOS` | `9.1` | `4ADA1510-EA30-41B4-AF0B-D8210BE236E9`
+`Apple Watch Series 5 (40mm)` | `watchOS` | `9.4` | `420ED7B2-2C87-4528-9F5C-106EF021985D`
+`Apple Watch Series 5 (44mm)` | `watchOS` | `9.4` | `8736E205-AC0D-4E88-AE86-532A1612D9AD`
+`Apple Watch Series 6 (40mm)` | `watchOS` | `9.4` | `40DD7740-8FB9-4BAA-85D9-38C8614CD99A`
+`Apple Watch Series 6 (44mm)` | `watchOS` | `9.4` | `943DE653-F80F-492D-87E7-D7CF9A809A64`
+`Apple Watch Series 7 (41mm)` | `watchOS` | `9.4` | `8309696B-46AB-4EC2-848F-C39C54DECDF3`
+`Apple Watch Series 7 (45mm)` | `watchOS` | `9.4` | `02894514-FFBB-417A-8269-8824874DF96C`
+`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `9.4` | `E5D06BCF-C0D3-4E1A-8DE3-2DCEFCB912D8`
+`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `9.4` | `6A7844E1-D6A2-4E58-8E80-0DA4DB4C2D7B`
+`Apple Watch Series 8 (41mm)` | `watchOS` | `9.4` | `70846273-3B75-41A2-93FF-D42F3C9CDDE9`
+`Apple Watch Series 8 (45mm)` | `watchOS` | `9.4` | `0125B768-83B1-44CD-B4E8-4CCBEBE6E0C3`
+`Apple Watch Ultra (49mm)` | `watchOS` | `9.4` | `B2A57FD5-7249-4114-B5B8-0C517E044ADB`
+`Apple Watch Series 5 (40mm)` | `watchOS` | `10.2` | `43125436-ACBA-4763-BB61-7455977D592C`
+`Apple Watch Series 5 (44mm)` | `watchOS` | `10.2` | `03EB8AAE-1833-45E7-BB85-73873DE1B88F`
+`Apple Watch Series 6 (40mm)` | `watchOS` | `10.2` | `BF92399C-F22C-435D-9E50-AB12CC3B46AB`
+`Apple Watch Series 6 (44mm)` | `watchOS` | `10.2` | `C46316A2-7303-40D2-BDD7-B8D9490A2713`
+`Apple Watch Series 7 (41mm)` | `watchOS` | `10.2` | `9BE1BDC4-2CF7-4949-B23D-45EB868C800D`
+`Apple Watch Series 7 (45mm)` | `watchOS` | `10.2` | `D3745C6B-682C-4BA9-AFA9-85FF503C315B`
+`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `10.2` | `41A18520-242F-4722-A243-9AAE95CD5448`
+`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `10.2` | `B90B8B37-3753-45A3-8014-78A43B99C42E`
+`Apple Watch Series 8 (41mm)` | `watchOS` | `10.2` | `3EF1CBBD-A1C3-4231-87C7-A3105E1A1BA8`
+`Apple Watch Series 8 (45mm)` | `watchOS` | `10.2` | `80B6E1AC-58C1-4132-976F-EA3427D0C723`
+`Apple Watch Ultra (49mm)` | `watchOS` | `10.2` | `4CC5CA31-84BD-4A46-862C-6F8489EA4201`
+`Apple Watch Series 9 (41mm)` | `watchOS` | `10.2` | `A6198710-A9BE-49D1-8E08-687BEDC8C4C3`
+`Apple Watch Series 9 (45mm)` | `watchOS` | `10.2` | `D6FDD15B-E99F-4252-9881-7FCB6E795280`
+`Apple Watch Ultra 2 (49mm)` | `watchOS` | `10.2` | `B9511BC2-ACF2-40FA-A5C0-834EC99CBF20`
+`Apple TV` | `tvOS` | `17.2` | `2C1F7F97-B64C-4963-99BE-8D48A2CC092D`
+`Apple TV 4K (3rd generation)` | `tvOS` | `17.2` | `E5464A34-5D54-4E80-B540-E8CA5C7FE2D7`
+`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `17.2` | `512CD3BC-28C9-47F5-AF29-3122A4E5A954`
+`iPhone SE (3rd generation)` | `iOS` | `17.0` | `01E9AF43-962B-45AF-BCEB-B9FC9FFA0730`
+`iPhone 14` | `iOS` | `17.0` | `F198433B-052C-4345-8F69-63C6E4B4B178`
+`iPhone 14 Plus` | `iOS` | `17.0` | `5C733A01-D7E1-406B-A908-5FFFDE8AEBB0`
+`iPhone 14 Pro` | `iOS` | `17.0` | `D675694F-12CF-462E-ABEA-374906BBB7E6`
+`iPhone 14 Pro Max` | `iOS` | `17.0` | `C032214A-EDD0-4980-B1D1-53FBFBBC69D2`
+`iPhone 15` | `iOS` | `17.0` | `85C2FCF4-5F0D-4071-B143-763ED535830D`
+`iPhone 15 Plus` | `iOS` | `17.0` | `82807D17-F8FB-4F75-B88A-58170C8F4643`
+`iPhone 15 Pro` | `iOS` | `17.0` | `F0827C97-98E6-46FD-A6CF-543F2A618831`
+`iPhone 15 Pro Max` | `iOS` | `17.0` | `7ED356F3-93E9-4E89-AA47-51DE246147A8`
+`iPad Air (5th generation)` | `iOS` | `17.0` | `85044C00-EF09-40AA-A094-2E9F9520C40B`
+`iPad (10th generation)` | `iOS` | `17.0` | `9B2A04E9-2D66-40B3-B719-D57FCBC8412D`
+`iPad mini (6th generation)` | `iOS` | `17.0` | `CE123E03-BF68-46E6-A1F9-21A920CF98B8`
+`iPad Pro (11-inch) (4th generation)` | `iOS` | `17.0` | `FD5EA594-1A27-4B99-81C5-59062D3D0207`
+`iPad Pro (12.9-inch) (6th generation)` | `iOS` | `17.0` | `7778A7A2-FB00-4C20-B654-98904A63A19C`
+`Apple TV` | `tvOS` | `16.4` | `E2465695-F6E5-48A9-B433-15E346427B20`
+`Apple TV 4K (3rd generation)` | `tvOS` | `16.4` | `FCE0F192-F930-497E-B70F-8D3DC0BFAE4D`
+`Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `16.4` | `F01CBD1C-AB2B-42FC-8537-C8BDD0FD9C5D`
+`iPhone SE (3rd generation)` | `iOS` | `17.2` | `29634BB4-8820-4FBE-BCED-E717EDC7D7D9`
+`iPhone 14` | `iOS` | `17.2` | `8956FC57-B4CF-42C6-90AE-3945CEF9260F`
+`iPhone 14 Plus` | `iOS` | `17.2` | `7DE41E9F-536C-4C72-ADCB-6AE6E3C33418`
+`iPhone 14 Pro` | `iOS` | `17.2` | `8AF8D2C5-AD70-4C50-8CB4-6F74B12F3DDF`
+`iPhone 14 Pro Max` | `iOS` | `17.2` | `8837E314-C2DF-4C1D-9329-EFBA5AF20F22`
+`iPhone 15` | `iOS` | `17.2` | `EBA06FC9-04D7-4D39-B22B-84F84E377A86`
+`iPhone 15 Plus` | `iOS` | `17.2` | `5CF6A028-CD30-4DE8-8F15-D6144CA9A560`
+`iPhone 15 Pro` | `iOS` | `17.2` | `038C8C5B-8753-4A16-B4A3-FD292E8A67DB`
+`iPhone 15 Pro Max` | `iOS` | `17.2` | `7653ABEE-6DF6-4420-93B7-061E185E1096`
+`iPad Air (5th generation)` | `iOS` | `17.2` | `554E1544-269D-45D5-8B99-27CE748FEC5A`
+`iPad (10th generation)` | `iOS` | `17.2` | `394B126C-4FAD-494E-8353-30CC925538F4`
+`iPad mini (6th generation)` | `iOS` | `17.2` | `B6837B19-884F-45F9-9624-85ED0FA8F689`
+`iPad Pro (11-inch) (4th generation)` | `iOS` | `17.2` | `78D8ABA4-27C1-4739-8AC0-CC63677F9E5F`
+`iPad Pro (12.9-inch) (6th generation)` | `iOS` | `17.2` | `73CF986C-8548-414F-A810-F31582F54117`
+`Apple Watch Series 5 (40mm)` | `watchOS` | `10.0` | `BA4A1400-2618-4159-B761-56CBF8BA3979`
+`Apple Watch Series 5 (44mm)` | `watchOS` | `10.0` | `E801EBE0-7FF4-4563-B728-4A10343CF3CC`
+`Apple Watch Series 6 (40mm)` | `watchOS` | `10.0` | `205E4829-26B5-4FAB-818B-21D647AD987F`
+`Apple Watch Series 6 (44mm)` | `watchOS` | `10.0` | `2255BB54-FCEC-463D-B92B-0D04F0D87EDC`
+`Apple Watch Series 7 (41mm)` | `watchOS` | `10.0` | `689DDDD9-A048-4EEA-8B77-98AAD480F8EF`
+`Apple Watch Series 7 (45mm)` | `watchOS` | `10.0` | `7612554A-1E67-46D0-A5CC-AB32D1366E98`
+`Apple Watch SE (40mm) (2nd generation)` | `watchOS` | `10.0` | `9C8FF251-4720-4C9D-9A64-98E14C271331`
+`Apple Watch SE (44mm) (2nd generation)` | `watchOS` | `10.0` | `B85BE2AF-765E-442E-95C6-9EDE2F83E639`
+`Apple Watch Series 8 (41mm)` | `watchOS` | `10.0` | `49B4B5F7-1C0A-4E9E-8D6A-3CED9E20C3F4`
+`Apple Watch Series 8 (45mm)` | `watchOS` | `10.0` | `77E443E7-87A1-4D8C-844F-F1C470BDF92D`
+`Apple Watch Ultra (49mm)` | `watchOS` | `10.0` | `EF5A4275-7E0A-4297-8B69-D49A2958EB30`
+`Apple Watch Series 9 (41mm)` | `watchOS` | `10.0` | `2915DC55-7FB3-4B9D-A4E0-0DC7C717D84E`
+`Apple Watch Series 9 (45mm)` | `watchOS` | `10.0` | `B6EA10A1-6980-41F0-8C14-4EEE4A13F3C4`
+`Apple Watch Ultra 2 (49mm)` | `watchOS` | `10.0` | `604BAA74-6694-40AF-B7FF-68B94391BD9F`
