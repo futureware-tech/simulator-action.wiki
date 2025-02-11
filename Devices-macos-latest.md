@@ -138,8 +138,8 @@
 `Apple Watch Series 7 (41mm)` | `watchOS` | `11.2` | `2752765A-1ABE-41D2-86B7-03A63EEC8338`
 `Apple Watch Series 6 (44mm)` | `watchOS` | `11.2` | `807D9AD6-8293-41A9-B301-CF48025B0A9F`
 `Apple Watch Series 6 (40mm)` | `watchOS` | `11.2` | `563DEA1A-F3C6-425A-81A1-2A08E57EF3B6`
-`Apple Watch Series 5 (44mm)` | `watchOS` | `11.2` | `3F76FD25-D690-450C-A0A4-E7A5D5740E52`
-`Apple Watch Series 5 (40mm)` | `watchOS` | `11.2` | `DD1D44A8-C6BF-4005-BFB8-4D032F393760`
+`Apple Watch Series 5 (44mm)` | `watchOS` | `11.2` | `F756786D-0B81-4A17-934D-534EE05F4F89`
+`Apple Watch Series 5 (40mm)` | `watchOS` | `11.2` | `C30830B9-B9D2-4F2C-A3FE-2230C04D423B`
 `Apple TV 4K (3rd generation)` | `tvOS` | `18.1` | `17BF2412-4FEF-459C-9D5E-9BB05330D565`
 `Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `18.1` | `A58A244C-5BF1-4D13-B80B-7830DE9366CB`
 `Apple TV` | `tvOS` | `18.1` | `9A0BBBDE-681A-4140-B175-04EA71207C96`
