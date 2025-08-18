@@ -25,6 +25,7 @@
 `iPad Air 11-inch (M2)` | `iOS` | `18.4` | `62052096-8875-4DE0-B726-22A2C111DD27`
 `iPad Air 13-inch (M2)` | `iOS` | `18.4` | `DAF29DB6-DFBB-4D29-B3C8-5C4BC44169A6`
 `iPad (10th generation)` | `iOS` | `18.4` | `3DC27B48-4A58-41DC-BF8C-AF5F4CCFD473`
+`iPad mini (6th generation)` | `iOS` | `18.4` | `174B19FA-6EFB-41BC-9CFC-785CFC010A77`
 `Apple Vision Pro` | `xrOS` | `2.3` | `8B261515-0830-4678-97FB-97367E5627BF`
 `Apple Watch Series 10 (46mm)` | `watchOS` | `11.5` | `7EC04177-01ED-4E9C-9959-B543217D106F`
 `Apple Watch Series 10 (42mm)` | `watchOS` | `11.5` | `B4304754-E7CE-4044-B345-F44A6D8B2747`
