@@ -103,7 +103,6 @@
 `iPad Air 13-inch (M2)` | `iOS` | `18.1` | `14BB9CEE-B529-4E29-9BE9-454F8FBC738B`
 `iPad mini (A17 Pro)` | `iOS` | `18.1` | `A4803CC8-09FE-44A8-8FA8-8D919C5A8FC9`
 `iPad (10th generation)` | `iOS` | `18.1` | `4EA89DC4-AAD9-4E24-BCAF-BBB9341098CE`
-`iPad mini (6th generation)` | `iOS` | `18.1` | `33EA1BE5-1818-4A87-A77A-3574D773E1EB`
 `Apple TV 4K (3rd generation)` | `tvOS` | `17.0` | `C7BCD116-1151-425C-98A9-0113478864FE`
 `Apple TV 4K (3rd generation) (at 1080p)` | `tvOS` | `17.0` | `515A178F-058A-406A-BF81-A30B4299AD8F`
 `Apple TV` | `tvOS` | `17.0` | `39AAC3CD-2B1B-4A0E-9939-764A2F8F03E8`
