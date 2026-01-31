@@ -7,3 +7,4 @@ Here's a list of supported devices, for each runner configuration (`os`):
 - [`macos-13`](Devices-macos-13)
 - [`macos-14`](Devices-macos-14)
 - [`macos-15`](Devices-macos-15)
+- [`macos-26`](Devices-macos-26)
